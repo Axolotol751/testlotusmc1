@@ -1,0 +1,48 @@
+/* ============================================
+   FONTS
+   ============================================ */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap');
+
+/* ============================================
+   DESIGN TOKENS
+   ============================================ */
+:root {
+  /* Backgrounds */
+  --bg-primary: #0e0d0b;
+  --bg-secondary: #141310;
+  --bg-card: #1a1916;
+  --bg-card-hover: #1f1e1a;
+
+  /* Text */
+  --text-primary: #e8e0d0;
+  --text-secondary: #a8a090;
+  --text-muted: #686058;
+
+  /* Accents */
+  --accent-green: #8fa888;
+  --accent-green-dim: rgba(143, 168, 136, 0.15);
+  --accent-green-hover: rgba(143, 168, 136, 0.1);
+  --accent-ochre: #c8a97e;
+  --accent-ochre-dim: rgba(200, 169, 126, 0.12);
+
+  /* Borders */
+  --border-subtle: rgba(232, 224, 208, 0.06);
+  --border-light: rgba(232, 224, 208, 0.1);
+
+  /* Fonts */
+  --font-serif: 'Cormorant Garamond', 'Noto Serif JP', 'Georgia', serif;
+  --font-sans: 'Inter', -apple-system, 'Segoe UI', sans-serif;
+  --font-jp: 'Noto Serif JP', serif;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 6rem;
+  --space-2xl: 10rem;
+
+  /* Motion */
+  --transition: 0.3s ease;
+  --transition-slow: 0.6s ease;
+}
